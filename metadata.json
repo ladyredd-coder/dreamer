@@ -1,0 +1,6 @@
+{
+  "name": "Somnia — Multi-Modal Dream Journal",
+  "description": "Voice-capture dreams upon waking for AI transcription, surrealist emotional artwork generation, structured Jungian archetype interpretation, and multi-turn symbol dialogue.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
